@@ -29,7 +29,7 @@ pyvenv.cfg
 Thumbs.db
 
 # Selenium / Drivers
-chromedriver.exe
+# chromedriver.exe
 error_screenshots/
 
 # Excel / Data / Reports
